@@ -57,7 +57,7 @@ pushd /var/www/html/osem
 
 cp dotenv.example .env.production
 echo '# .env.production setup
-SECRET_KEY_BASE=ef2eb183bd5b1539ee6ee63d9b2376d0b66785d092176a3c83bde1ef49d4092b404348f8a391661542e326bc4151da8b7b293b24deb4090c09152fdaad8ef5bb
+SECRET_KEY_BASE=<ef2eb183bd5b1539ee6ee63d9b2376d0b6...>
 RAILS_ENV=production
 OSEM_NAME="DevOps-DF LEG"' >> .env.production
 
