@@ -1,6 +1,6 @@
 # OSEM served by passenger on CEntOS 7
 
-A sample script to install standalone OSEM in passenger: CEntOS-7+Apache
+A sample script for a standalone install of OSEM in passenger: CEntOS-7+Apache
 
 ```bash
 #!/bin/bash -x
