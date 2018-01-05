@@ -78,12 +78,12 @@ bundle exec rake assets:precompile
 
 # tentar Mailgun: https://launchschool.com/blog/handling-emails-in-rails
 echo '
-OSEM_SMTP_ADDRESS="smtp.gmail.com"
+OSEM_SMTP_ADDRESS="smtp.example.com"
 OSEM_SMTP_PORT="587"
-OSEM_SMTP_USERNAME="devops.df@gmail.com"
-OSEM_SMTP_PASSWORD="NzLHGsc>5<CKA|6c"
+OSEM_SMTP_USERNAME="devops.df@example.com"
+OSEM_SMTP_PASSWORD="devops.df-password"
 OSEM_SMTP_AUTHENTICATION="true"
-OSEM_SMTP_DOMAIN="gmail.com"
+OSEM_SMTP_DOMAIN="example.com"
 OSEM_SMTP_ENABLE_STARTTLS_AUTO="true"
 OSEM_SMTP_OPENSSL_VERIFY_MODE="none"' >> .env.production
 
